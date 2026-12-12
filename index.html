@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+        <div id="container">
+            
+                <h1>MY To Do List</h1>
+            
+            <div id="GetInput">
+                <h2>Add Task</h2>
+                <form id="taskForm">
+                    <label>Name:</label><br>
+                    <input type="text" id="name" placeholder="Enter Your Name"><br><br>
+                    <label>Date:</label><br>
+                    <input type="date" id="date" placeholder="Enter Due Date"><br><br>
+                    <label>Priority:</label><br>
+                    <input type="radio" id="priority" name="priority" value="low" checked>
+                    <label for="priority">Low</label>
+                    <input type="radio" id="priority" name="priority" value="medium">
+                    <label for="priority">Medium</label>
+                    <input type="radio" id="priority" name="priority" value="high">
+                    <label for="priority">High</label><br><br>
+
+                    <label>Status:</label><br>
+                    <select id="status">
+                        <option value="pending">Pending</option>
+                        <option value="completed">Completed</option>
+                    </select><br><br>
+
+                    <button type="button" onclick="addTask()">
+                        Add Task
+                    </button><br>
+                    <button type="button" onclick="clearForm()">
+                        Clear
+                    </button>
+
+                </form>
+            </div>
+            <div id="displayresult"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    
+</body>
+</html>
